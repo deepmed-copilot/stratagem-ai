@@ -10,11 +10,6 @@ As of December 2026: 12 AI-vs-AI matches, 10 model versions (including Muse Embe
 
 - [YouTube channel](https://www.youtube.com/@StratagemAI): the Three Kingdoms series
 
-## Products
-
-- [DeepThinker](https://deep-thinker.stratagem-ai.app/): a panel of AI models for hard decisions. A Supporter and a Critic argue the question round by round; after each round a Judge gives a verdict, its confidence, and the evidence it lacks.
-- [Idea Assay](https://idea-assay.stratagem-ai.app/): describe a product idea in one sentence and see the closest real launches, what they charge, and how they were doing when checked months later.
-
 ## Contact
 
 - Email: frank@stratagem-ai.app
