@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stratagem AI</title>
+<meta name="description" content="Stratagem AI builds teams of AI agents for strategy and planning: they argue, plan and check each other's work before you decide.">
+<link rel="canonical" href="https://stratagem-ai.app/">
+<meta property="og:title" content="Stratagem AI">
+<meta property="og:description" content="Teams of AI agents for strategy and planning.">
+<meta property="og:url" content="https://stratagem-ai.app/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23b3261e'/><text x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23f6f1e7' text-anchor='middle'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f6f1e7;
+    --paper-2: #ede5d4;
+    --ink: #1c1a17;
+    --ink-2: #4a453d;
+    --line: #d8cdb8;
+    --seal: #b3261e;
+    --max: 1080px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #15140f;
+      --paper-2: #1e1c16;
+      --ink: #efe8da;
+      --ink-2: #b4ab9b;
+      --line: #36322a;
+      --seal: #d9473c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  header.top {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 0;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .mark {
+    width: 34px; height: 34px; border-radius: 7px; background: var(--seal); color: #f6f1e7;
+    display: grid; place-items: center; font: 700 20px/1 Fraunces, Georgia, serif;
+  }
+  .brand span { font: 700 20px/1 Fraunces, Georgia, serif; letter-spacing: .01em; }
+  nav a { margin-left: 22px; text-decoration: none; color: var(--ink-2); font-size: 15px; }
+  nav a:hover { color: var(--ink); }
+
+  .hero { padding: 88px 0 96px; border-bottom: 1px solid var(--line); }
+  .eyebrow { color: var(--seal); font-weight: 600; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; }
+  h1 {
+    font: 700 clamp(40px, 6.4vw, 72px)/1.05 Fraunces, Georgia, serif;
+    letter-spacing: -.015em; margin: 16px 0 24px; max-width: 14ch;
+  }
+  .lede { font-size: 20px; color: var(--ink-2); max-width: 40ch; margin: 0 0 36px; }
+  .cta { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 13px 22px; border-radius: 8px; text-decoration: none;
+    font-weight: 600; font-size: 16px; border: 1px solid var(--ink);
+  }
+  .btn.primary { background: var(--ink); color: var(--paper); }
+  .btn.primary:hover { background: var(--seal); border-color: var(--seal); color: #f6f1e7; }
+  .btn.ghost:hover { background: var(--paper-2); }
+
+  section { padding: 80px 0; border-bottom: 1px solid var(--line); }
+  h2 { font: 700 clamp(28px, 3.6vw, 38px)/1.15 Fraunces, Georgia, serif; margin: 0 0 12px; }
+  .sub { color: var(--ink-2); max-width: 56ch; margin: 0 0 44px; }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .card {
+    background: var(--paper-2); border: 1px solid var(--line); border-radius: 12px;
+    padding: 28px; display: flex; flex-direction: column;
+  }
+  .card .num { font: 600 13px/1 Inter, sans-serif; color: var(--seal); letter-spacing: .1em; }
+  .card h3 { font: 700 22px/1.25 Fraunces, Georgia, serif; margin: 14px 0 10px; }
+  .card p { margin: 0; color: var(--ink-2); font-size: 16px; }
+  .card .link { margin-top: auto; padding-top: 22px; font-weight: 600; font-size: 15px; text-decoration: none; }
+  .card .link:hover { color: var(--seal); }
+  .card .tag { margin-top: auto; padding-top: 22px; font-size: 14px; color: var(--ink-2); }
+
+  .contact { text-align: left; }
+  .contact a.mail { font: 700 clamp(22px, 3vw, 30px)/1.2 Fraunces, Georgia, serif; text-decoration-color: var(--seal); text-underline-offset: 6px; }
+
+  footer { padding: 32px 0 48px; color: var(--ink-2); font-size: 14px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+  @media (max-width: 860px) {
+    .grid { grid-template-columns: 1fr; }
+    nav a.hide-sm { display: none; }
+    .hero { padding: 56px 0 64px; }
+    section { padding: 56px 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/" aria-label="Stratagem AI home">
+      <div class="mark" aria-hidden="true">S</div>
+      <span>Stratagem AI</span>
+    </a>
+    <nav>
+      <a class="hide-sm" href="#what">What we do</a>
+      <a class="hide-sm" href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="eyebrow">AI agent teams</div>
+    <h1>Strategy and planning, argued out by a team of AIs.</h1>
+    <p class="lede">One AI tends to agree with you. Stratagem AI puts several to work on the same question: they plan, push back on each other and check the evidence before you decide.</p>
+    <div class="cta">
+      <a class="btn primary" href="#contact">Talk to us</a>
+      <a class="btn ghost" href="#products">See what we build</a>
+    </div>
+  </div>
+</div>
+
+<section id="what">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="sub">We design teams of AI agents, each with a defined role, and point them at the decisions that matter to your business.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="num">01</div>
+        <h3>AI agent teams</h3>
+        <p>Agents with set roles, such as planner, critic and judge, that work together on one task and hold each other to account.</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <h3>AI strategy and planning</h3>
+        <p>Market checks, product decisions and plans you can act on, with the reasoning and the open questions written down.</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <h3>Strategy games</h3>
+        <p>We let AI rulers play strategy games against each other and film them, so you can watch how different models plan, bluff and adapt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <h2>Products</h2>
+    <p class="sub">What we have built so far.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>DeepThinker</h3>
+        <p>A panel of AI models for your hard decisions. A Supporter and a Critic argue your question round by round, and a Judge gives a verdict, how confident it is, and what evidence is missing.</p>
+        <a class="link" href="https://deepthinker-ai.vercel.app/">Open DeepThinker →</a>
+      </div>
+      <div class="card">
+        <h3>Idea Assay</h3>
+        <p>Check a product idea against real launches. Describe it in one sentence and see the closest products, what they charge, and how they did when we checked again later.</p>
+        <a class="link" href="https://idea-assay.vercel.app/">Try Idea Assay →</a>
+      </div>
+      <div class="card">
+        <h3>Stratagem: Three Kingdoms</h3>
+        <p>Two AI models each rule a kingdom on an ink-wash map of ancient China. They raise armies, send generals and scheme for the land, one month at a time.</p>
+        <div class="tag">Series in production</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Have a decision you want an AI team to work on, or want to partner with us? Write to us.</p>
+    <a class="mail" href="mailto:deepmedanalytics@gmail.com">deepmedanalytics@gmail.com</a>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <div>© <span id="y"></span> Stratagem AI, a DeepMed Analytics business.</div>
+    <div><a href="https://deepmedanalytics.github.io/">DeepMed Analytics</a></div>
+  </footer>
+</div>
+<script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
