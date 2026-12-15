@@ -1,6 +1,6 @@
 # Stratagem AI
 
-> Stratagem AI studies how frontier AI models think strategically. It puts models against each other in strategy games, hard decisions and shifting markets, measures where they fall short, and builds systems that do better.
+> Stratagem AI studies how frontier AI models think strategically. It puts models against each other in strategy games, hard decisions and changing competitive landscapes, measures where they fall short, and builds systems that do better.
 
 ## The Three Kingdoms series (机谋：三国风云)
 
