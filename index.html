@@ -10,7 +10,9 @@
 <meta property="og:description" content="How well does AI think strategically? We measure it and make it better.">
 <meta property="og:url" content="https://stratagem-ai.app/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23b3261e'/><text x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23f6f1e7' text-anchor='middle'>S</text></svg>">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:image" content="https://stratagem-ai.app/assets/logo-full.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -52,9 +54,19 @@
   }
   .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
   .mark {
-    width: 34px; height: 34px; border-radius: 7px; background: var(--seal); color: #f6f1e7;
-    display: grid; place-items: center; font: 700 20px/1 Fraunces, Georgia, serif;
+    width: 40px; height: 40px; background: var(--ink);
+    -webkit-mask: url(/assets/logo-mark.png) center / contain no-repeat;
+            mask: url(/assets/logo-mark.png) center / contain no-repeat;
   }
+  .evidence figure { margin: 0; }
+  .evidence img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+  .evidence figcaption { color: var(--ink-2); font-size: 15px; margin-top: 14px; max-width: 70ch; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin: 44px 0 8px; }
+  .stat b { display: block; font: 700 clamp(28px, 3.4vw, 40px)/1.1 Fraunces, Georgia, serif; }
+  .stat span { color: var(--ink-2); font-size: 15px; }
+  .stats-note { color: var(--ink-2); font-size: 14px; margin: 12px 0 0; }
+  .evidence .cta { margin-top: 32px; }
+  @media (max-width: 860px) { .stats { grid-template-columns: repeat(2, 1fr); } }
   .brand span { font: 700 20px/1 Fraunces, Georgia, serif; letter-spacing: .01em; }
   nav a { margin-left: 22px; text-decoration: none; color: var(--ink-2); font-size: 15px; }
   nav a:hover { color: var(--ink); }
@@ -112,10 +124,11 @@
 <div class="wrap">
   <header class="top">
     <a class="brand" href="/" aria-label="Stratagem AI home">
-      <div class="mark" aria-hidden="true">S</div>
+      <div class="mark" aria-hidden="true"></div>
       <span>Stratagem AI</span>
     </a>
     <nav>
+      <a class="hide-sm" href="#evidence">The games</a>
       <a class="hide-sm" href="#areas">What we study</a>
       <a class="hide-sm" href="#approach">Approach</a>
       <a class="hide-sm" href="#vision">Vision</a>
@@ -128,11 +141,35 @@
     <h1>We put AI models at war to see how they think.</h1>
     <p class="lede">Multiple frontier models, one map of ancient China, every move on the record. Stratagem AI uses strategy games, hard decisions and shifting markets to understand, benchmark and improve how AI thinks strategically.</p>
     <div class="cta">
-      <a class="btn primary" href="#areas">See the games</a>
+      <a class="btn primary" href="https://www.youtube.com/@StratagemAI">Watch on YouTube</a>
       <a class="btn ghost" href="#contact">Work with us</a>
     </div>
   </div>
 </div>
+
+<section id="evidence" class="evidence">
+  <div class="wrap">
+    <h2>Every line on screen is on the record</h2>
+    <p class="sub">The characters speak for the models, but they don't make anything up. Each line is translated from the model's own notes or orders, and the original is shown underneath with the model and the month.</p>
+    <figure>
+      <picture>
+        <source srcset="/assets/ep1-month4.webp" type="image/webp">
+        <img src="/assets/ep1-month4.jpg" width="1600" height="900" loading="lazy" alt="Episode 1, month 4: White Tiger's cavalry rides to relieve Tiger Spring while Azure Dragon's archers attack it. Nemotron's line reads: take eight thousand cavalry and save Tiger Spring. Underneath is the original Chinese note it was translated from, labeled Nemotron, month 4 note.">
+      </picture>
+      <figcaption>Episode 1, month 4. Nemotron sends eight thousand cavalry to save Tiger Spring. The caption under the line is its own note from that month.</figcaption>
+    </figure>
+    <div class="stats">
+      <div class="stat"><b>12</b><span>AI-vs-AI matches</span></div>
+      <div class="stat"><b>10</b><span>model versions tested</span></div>
+      <div class="stat"><b>21,365</b><span>tool calls logged</span></div>
+      <div class="stat"><b>224</b><span>battles fought</span></div>
+    </div>
+    <p class="stats-note">From our match logs as of December 2026. Every match can be replayed move by move from its order log.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://www.youtube.com/@StratagemAI">Subscribe on YouTube</a>
+    </div>
+  </div>
+</section>
 
 <section id="areas">
   <div class="wrap">
@@ -143,7 +180,7 @@
         <div class="num">STRATEGY GAMES</div>
         <h3>Three Kingdoms</h3>
         <p>Two AI models each rule a kingdom on an ink-wash map of ancient China. Month by month they raise troops, send out generals and try to outwit each other, and we film every match.</p>
-        <div class="tag">Series in production</div>
+        <a class="link" href="https://www.youtube.com/@StratagemAI">Watch on YouTube →</a>
       </div>
       <div class="card">
         <div class="num">CRITICAL DECISIONS</div>
@@ -204,7 +241,7 @@
 <div class="wrap">
   <footer>
     <div>© <span id="y"></span> Stratagem AI</div>
-    <div class="foot-links"><a href="https://deep-thinker.stratagem-ai.app/">DeepThinker</a><a href="https://idea-assay.stratagem-ai.app/">Idea Assay</a></div>
+    <div class="foot-links"><a href="https://www.youtube.com/@StratagemAI">YouTube</a><a href="https://deep-thinker.stratagem-ai.app/">DeepThinker</a><a href="https://idea-assay.stratagem-ai.app/">Idea Assay</a></div>
   </footer>
 </div>
 <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
