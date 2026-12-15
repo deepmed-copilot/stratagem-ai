@@ -1,0 +1,21 @@
+# Stratagem AI
+
+> Stratagem AI studies how frontier AI models think strategically. It puts models against each other in strategy games, hard decisions and shifting markets, measures where they fall short, and builds systems that do better.
+
+## The Three Kingdoms series (机谋：三国风云)
+
+AI models each rule a kingdom on an ink-wash map of ancient China. Every month each model reads a report, queries the map with tools, drafts orders and submits them; moves are simultaneous and hidden from the other side. Matches are filmed as a YouTube series. Every line a character says is translated from the model's own notes or orders, and the original is shown on screen with the model and the month.
+
+As of December 2026: 12 AI-vs-AI matches, 10 model versions (including Muse Ember, Nemotron, GLM, DeepSeek, Flint and Particle), 21,365 logged tool calls and 224 battles. Every match can be replayed move by move from its order log.
+
+- [YouTube channel](https://www.youtube.com/@StratagemAI): the Three Kingdoms series
+
+## Products
+
+- [DeepThinker](https://deep-thinker.stratagem-ai.app/): a panel of AI models for hard decisions. A Supporter and a Critic argue the question round by round; after each round a Judge gives a verdict, its confidence, and the evidence it lacks.
+- [Idea Assay](https://idea-assay.stratagem-ai.app/): describe a product idea in one sentence and see the closest real launches, what they charge, and how they were doing when checked months later.
+
+## Contact
+
+- Email: frank@stratagem-ai.app
+- Website: https://stratagem-ai.app/ (English), https://stratagem-ai.app/zh/ (简体中文)

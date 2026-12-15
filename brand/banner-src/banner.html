@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@500&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;width:2560px;height:1440px;overflow:hidden;background:#e8d5b0}
+  .map{position:absolute;inset:0;background:url(map.png) center/cover}
+  /* soft paper wash so the type reads over the river and the pass */
+  .wash{position:absolute;left:50%;top:50%;width:1500px;height:520px;transform:translate(-50%,-50%);
+        background:radial-gradient(closest-side, rgba(243,234,214,.96) 55%, rgba(243,234,214,.75) 75%, rgba(243,234,214,0) 100%)}
+  /* YouTube safe area: 1546 x 423 in the middle */
+  .safe{position:absolute;left:50%;top:50%;width:1546px;height:423px;transform:translate(-50%,-50%);
+        display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px}
+  .row{display:flex;align-items:center;gap:34px}
+  .word{display:flex;align-items:flex-end;gap:0}
+  .word .name{margin-left:-14px;padding-bottom:6px}
+  .mark{width:200px;height:200px;margin-bottom:-22px;background:#1c1a17;-webkit-mask:url(logo-mark.png) center/contain no-repeat;mask:url(logo-mark.png) center/contain no-repeat}
+  .name{font:700 132px/1 Fraunces,Georgia,serif;color:#1c1a17;letter-spacing:-.01em}
+  .seal{width:66px;align-self:flex-end;margin-bottom:18px}
+  .tag{font:500 40px/1.2 Inter,system-ui,sans-serif;color:#4a453d;letter-spacing:.01em}
+  .guide{position:absolute;left:50%;top:50%;width:1546px;height:423px;transform:translate(-50%,-50%);outline:3px dashed rgba(179,38,30,.0)}
+</style></head>
+<body>
+  <div class="map"></div><div class="wash"></div>
+  <div class="safe">
+    <div class="row"><div class="word"><div class="mark"></div><div class="name">tratagem AI</div></div><img class="seal" src="seal.png" alt=""></div>
+    <div class="tag">AI models at war. Who thinks deepest?</div>
+  </div>
+  <div class="guide"></div>
+</body></html>
